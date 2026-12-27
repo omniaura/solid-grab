@@ -6,7 +6,8 @@
     [
       "@semantic-release/npm",
       {
-        "provenance": true
+        "npmPublish": false,
+        "tarballDir": "release"
       }
     ],
     [
